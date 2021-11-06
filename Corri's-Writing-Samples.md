@@ -7,5 +7,7 @@ here is my documentation
 
 ![Bird](https://github.com/clbrennan/Writing-Examples/blob/main/STanager-Shapiro-ML.jpg)
 
+[brennancm@att.net](mailtobrennancm@att.net)
+
 
 
